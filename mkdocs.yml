@@ -67,3 +67,10 @@ nav:
       - Drone: hardware/drone.md
   - Software:
       - Overview: software/index.md
+  - Setup:
+      - Jetson Nano:
+          - SSH: setup/jetson_nano/ssh.md
+          - Wi-Fi: setup/jetson_nano/wifi.md
+      - Raspberry Pi 5:
+          - Flashing the OS: setup/pi5/flashing.md
+          - SSH: setup/pi5/ssh.md

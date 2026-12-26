@@ -10,6 +10,7 @@ Team docs for the 2026-27 Raytheon Autonomous Vehicle Competition.
 - [Competition rules](project/rules.md)
 - [Hardware](hardware/index.md)
 - [Software](software/index.md)
+- [Setup guides](setup/pi5/flashing.md)
 
 ## Links
 
